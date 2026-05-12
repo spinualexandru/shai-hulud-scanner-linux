@@ -1,5 +1,11 @@
 # Shai Hulud Scanner
 
+
+
+
+https://github.com/user-attachments/assets/b0bde83f-0d3b-48eb-a781-6c95d1d9da47
+
+
 Pure Node.js, read-only scanner for Shai Hulud indicators found in the local
 reference source. It uses only Node built-ins and does not install dependencies.
 
