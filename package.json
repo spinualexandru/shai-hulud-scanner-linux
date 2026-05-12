@@ -1,0 +1,17 @@
+{
+  "name": "shai-hulud-scanner",
+  "version": "1.0.0",
+  "description": "Pure Node Shai Hulud infestation scanner",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "shai-hulud-scanner": "./index.js"
+  },
+  "scripts": {
+    "scan": "node index.js",
+    "scan:home": "node index.js --home",
+    "test": "node index.js --path . --json"
+  }
+}
