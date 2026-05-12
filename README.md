@@ -6,6 +6,15 @@ reference source. It uses only Node built-ins and does not install dependencies.
 ## Usage
 
 ```bash
+npx shai-hulud-scanner
+npx shai-hulud-scanner --home
+npx shai-hulud-scanner --path /some/project --json
+npx shai-hulud-scanner --full --exclude /known/reference/source
+```
+
+For a local checkout:
+
+```bash
 npm run scan
 npm run scan:home
 node index.js --path /some/project --json
